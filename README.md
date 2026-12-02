@@ -8,7 +8,7 @@ TypeScript is my primary language. I also build web applications, APIs, and back
 
 I care about clear interfaces, dependable systems, and making complex workflows easier to use and maintain.
 
-[KidTag](https://kidtag.app) · [LinkedIn](https://www.linkedin.com/in/matthew-k-90a72642) · [Email](mailto:matthewkulina@icloud.com)
+[KidTag](https://kidtag.app) · [Email](mailto:matthewkulina@icloud.com)
 
 ## Companies and industries
 
