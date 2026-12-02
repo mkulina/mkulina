@@ -132,4 +132,4 @@ Added an alternative Intel GPU power measurement path for systems without the ex
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/matthew-k-90a72642) · [Email](mailto:matthewkulina@icloud.com) · [KidTag](https://kidtag.app)
+[Website](https://kulina.tech) · [Email](mailto:matthewkulina@icloud.com) · [KidTag](https://kidtag.app)
